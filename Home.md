@@ -14,11 +14,11 @@ Credit to Wade Bourne (replit: @AllAwesome497) for the Discord bot replit templa
         * Known issue: Due to this method of checking language, input containing emojis is automatically considered Japanese.
     * If so, source & target language headers will change to EN and JP respectively, before the API call.
     * Bot will return Japanese translation of entered English text
-
-**Planned Features:**  
 * Translation via reply
     * User replies to Japanese message with: !translate
     * Bot parses Japanese text from the original message & translates to English
+
+**Potential Improvements:**  
 * Private Translation
     * To reduce clutter and increase user privacy, integrate !translate as a "slash command" (which is hidden from Discord chat)
     * Rather than publicly replying, Bot returns translation as a server notification for the user who entered the command
