@@ -10,6 +10,7 @@ Credit to Wade Bourne (replit: @AllAwesome497) for the Discord bot replit templa
     * Bot replies to user: [Translated English text]
 * English to Japanese Translation
     * !translate function will check if the given string (excluding spaces) is alphanumeric.
+        * Issue: Japanese text **does** evaluate as alphanumeric
     * If so, source & target language headers will change to EN and JP respectively, before the API call.
     * Bot will return Japanese translation of entered English text
 
