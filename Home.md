@@ -9,8 +9,9 @@ Credit to Wade Bourne (replit: @AllAwesome497) for the Discord bot replit templa
     * Bot parses English translation from DeepL API response
     * Bot replies to user: [Translated English text]
 * English to Japanese Translation
-    * !translate function will check if the given string (excluding spaces) is alphanumeric.
-        * Issue: Japanese text **does** evaluate as alphanumeric
+    * !translate function will check if the given string is able to be encoded as ASCII (covering English letters & most common special characters).
+        * Fixed previous issue, by changing alphanumeric check to ASCII check - Japanese is considered alphanumeric by python.
+        * Known issue: Due to this method of checking language, input containing emojis is automatically considered Japanese.
     * If so, source & target language headers will change to EN and JP respectively, before the API call.
     * Bot will return Japanese translation of entered English text
 
