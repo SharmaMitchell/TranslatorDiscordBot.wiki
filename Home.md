@@ -21,3 +21,9 @@ Credit to Wade Bourne (replit: @AllAwesome497) for the Discord bot replit templa
     * To reduce clutter and increase user privacy, integrate !translate as a "slash command" (which is hidden from Discord chat)
     * Rather than publicly replying, Bot returns translation as a server notification for the user who entered the command
     * Roadblocks: Discord.py does not support "slash commands", may need to switch to a different Discord library
+* Pronunciation Lookup
+    * [Forvo API](https://api.forvo.com/) Integration
+    * User enters command: !pronounce [Japanese word]
+    * Bot sends request to Forvo API
+    * Bot returns pronunciation audio to the Discord chat
+    * Drawbacks: Pronunciation audio limited to single words & common phrases; Impossible to integrate with "Private Translation"
